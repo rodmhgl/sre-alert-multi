@@ -137,6 +137,6 @@ pyright
 
 ## Releases
 
-On every push to `main`, [GitHub Actions](.github/workflows/build-and-push.yml) runs the lint and type checks. Then [python-semantic-release](https://python-semantic-release.readthedocs.io/) picks the next version from the [Conventional Commit](https://www.conventionalcommits.org/) messages: `feat` bumps the minor version, and `fix` or `perf` bumps the patch. If a release is cut, CI builds a multi-arch (`amd64`/`arm64`) image and pushes it to `ghcr.io/rodmhgl/sre-alert-multi` with `latest`, `X.Y.Z`, `X.Y` and `X` tags. 
+On every push to `main`, [GitHub Actions](.github/workflows/build-and-push.yml) runs the lint and type checks. Then [python-semantic-release](https://python-semantic-release.readthedocs.io/) picks the next version from the [Conventional Commit](https://www.conventionalcommits.org/) messages: `feat` bumps the minor version, and `fix` or `perf` bumps the patch. If a release is cut, CI builds a multi-arch (`amd64`/`arm64`) image and pushes it to `ghcr.io/rodmhgl/sre-alert-multi` with `latest`, `X.Y.Z`, `X.Y` and `X` tags.
 
 See [CHANGELOG.md](CHANGELOG.md) for the release history.
