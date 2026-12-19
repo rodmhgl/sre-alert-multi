@@ -240,7 +240,7 @@ def status():
             200,
         )
     except Exception as e:
-        return jsonify({"status": "unhealthy", "error": str(e)}), 50
+        return jsonify({"status": "unhealthy", "error": str(e)}), 500
 
 
 if __name__ == "__main__":
