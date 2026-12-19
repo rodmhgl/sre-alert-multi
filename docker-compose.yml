@@ -68,7 +68,7 @@ services:
       - "5004:5000"
     environment:
       - AI_MODEL_PROVIDER=gemini
-      - AI_MODEL_NAME=gemini-1.5-flash
+      - AI_MODEL_NAME=gemini-2.5-flash
       - GOOGLE_API_KEY=${GOOGLE_API_KEY}
       - DISCORD_WEBHOOK_URL=${DISCORD_WEBHOOK_URL}
       - LOG_LEVEL=INFO
