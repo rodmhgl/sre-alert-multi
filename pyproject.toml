@@ -1,6 +1,7 @@
 [project]
 name = "sre-alert-multi"
 version = "1.0.1"
+license = "MIT"
 
 [tool.semantic_release]
 branch = "main"
